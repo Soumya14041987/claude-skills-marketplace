@@ -1,0 +1,19 @@
+{
+  "name": "deck-architect-marp",
+  "version": "1.0.0",
+  "description": "Generates technical slide decks in Marp Markdown for CNCF, AWS Community, and Agentic AI meetups.",
+  "author": {
+    "name": "Soumyadip Chatterjee",
+    "url": "https://github.com/Soumya14041987"
+  },
+  "homepage": "https://github.com/Soumya14041987/claude-skills-marketplace",
+  "repository": "https://github.com/Soumya14041987/claude-skills-marketplace",
+  "license": "MIT",
+  "keywords": [
+    "slides",
+    "marp",
+    "cncf",
+    "aws",
+    "meetup"
+  ]
+}

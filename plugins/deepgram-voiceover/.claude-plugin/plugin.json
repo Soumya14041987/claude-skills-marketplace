@@ -1,0 +1,18 @@
+{
+  "name": "deepgram-voiceover",
+  "version": "1.0.0",
+  "description": "Generate the voiceover for an AI WITH SOUMYA video with Deepgram text-to-speech (male UK, US or Indian accent), one clip per script line with measured timings.",
+  "author": {
+    "name": "Soumyadip Chatterjee",
+    "url": "https://github.com/Soumya14041987"
+  },
+  "homepage": "https://github.com/Soumya14041987/claude-skills-marketplace",
+  "repository": "https://github.com/Soumya14041987/claude-skills-marketplace",
+  "license": "MIT",
+  "keywords": [
+    "voiceover",
+    "tts",
+    "deepgram",
+    "youtube"
+  ]
+}

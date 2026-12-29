@@ -1,0 +1,186 @@
+{
+  "name": "ai-with-soumya",
+  "owner": {
+    "name": "Soumyadip Chatterjee",
+    "url": "https://github.com/Soumya14041987"
+  },
+  "metadata": {
+    "description": "Claude Code plugins and Agent Skills by Soumyadip Chatterjee (AI WITH SOUMYA): YouTube video pipelines, hooks, thumbnails, analytics, technical blogs and meetup decks.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "motion-video-guided",
+      "source": "./plugins/motion-video-guided",
+      "description": "Guided multi-stage pipeline for AI WITH SOUMYA motion-graphics videos: choice questions at each stage, saved progress, approval gates. Use /motion-video-guided with a topic, or resume.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "category": "video",
+      "keywords": [
+        "motion-graphics",
+        "video",
+        "youtube",
+        "pipeline"
+      ]
+    },
+    {
+      "name": "deepgram-voiceover",
+      "source": "./plugins/deepgram-voiceover",
+      "description": "Generate the voiceover for an AI WITH SOUMYA video with Deepgram text-to-speech (male UK, US or Indian accent), one clip per script line with measured timings.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "category": "video",
+      "keywords": [
+        "voiceover",
+        "tts",
+        "deepgram",
+        "youtube"
+      ]
+    },
+    {
+      "name": "youtube-research-to-publish-pipeline",
+      "source": "./plugins/youtube-research-to-publish-pipeline",
+      "description": "End-to-end AI WITH SOUMYA video pipeline, long-form or Short: keyword research, script, voiceover, render, thumbnail, SEO metadata, upload, LinkedIn drafts.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "category": "video",
+      "keywords": [
+        "youtube",
+        "seo",
+        "pipeline",
+        "shorts"
+      ]
+    },
+    {
+      "name": "youtube-episode",
+      "source": "./plugins/youtube-episode",
+      "description": "Run the full AI WITH SOUMYA pipeline for a topic: research, titles, hooks, script, voiceover, video, thumbnail, metadata, playlist upload, LinkedIn drafts.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "category": "video",
+      "keywords": [
+        "youtube",
+        "pipeline",
+        "episode"
+      ]
+    },
+    {
+      "name": "shorts-hook-generator",
+      "source": "./plugins/shorts-hook-generator",
+      "description": "Generate hook ideas for YouTube videos for AI WITH SOUMYA. Shorts mode: 10 hook lines in a 2-column table, one per fixed format (Contrarian, Fear-Based, Authority, Time-Sensitive, Curiosity, Outcome-Based, Listicle, Scroll Interrupt, Regret-Based, Length-Based). Long-form mode: 5 opening lines...",
+      "version": "1.0.0",
+      "license": "MIT",
+      "category": "content",
+      "keywords": [
+        "youtube",
+        "shorts",
+        "hooks",
+        "copywriting"
+      ]
+    },
+    {
+      "name": "thumbnail-ideator",
+      "source": "./plugins/thumbnail-ideator",
+      "description": "Generate 4-5 thumbnail concepts for AI WITH SOUMYA videos in both formats: 16:9 long-form thumbnails and 9:16 Shorts cover frames, for any playlist (MCP: Zero to Hero, AI Agents, LangGraph, CrewAI, and future series). Grounded in curiosity-gap psychology. Use when the user asks for thumbnail...",
+      "version": "1.0.0",
+      "license": "MIT",
+      "category": "content",
+      "keywords": [
+        "youtube",
+        "thumbnails",
+        "shorts"
+      ]
+    },
+    {
+      "name": "intro-hook-writer",
+      "source": "./plugins/intro-hook-writer",
+      "description": "Write the opening of a YouTube video for AI WITH SOUMYA: a 30-40 second long-form intro (about 125 words) or a one-line Shorts hook, for any playlist (MCP: Zero to Hero, AI Agents: Zero to Hero, LangGraph, CrewAI, and future series). Use when the user gives a video topic or title and asks for an...",
+      "version": "1.0.0",
+      "license": "MIT",
+      "category": "content",
+      "keywords": [
+        "youtube",
+        "intro",
+        "hooks",
+        "scripts"
+      ]
+    },
+    {
+      "name": "report-card",
+      "source": "./plugins/report-card",
+      "description": "Generates a visual, dark-mode report card from a YouTube Studio Content-table CSV export (Advanced mode, last 28 days), split into Shorts and long-form and rolled up by playlist. Use when the user uploads a YouTube analytics CSV or asks how the channel or a playlist is doing. Covers 6 fixed...",
+      "version": "1.0.0",
+      "license": "MIT",
+      "category": "analytics",
+      "keywords": [
+        "youtube",
+        "analytics",
+        "report",
+        "csv"
+      ]
+    },
+    {
+      "name": "agentic-blog-architect",
+      "source": "./plugins/agentic-blog-architect",
+      "description": "Use whenever the user wants to write/draft a technical blog post on Agentic AI, AI Agents, any AWS service (GenAI, Bedrock AgentCore, EKS, containers, etc.), CNCF tools (Kubernetes, kagent, ArgoCD, Istio, OpenTelemetry), or integrations between them (e.g., \"kagent on EKS\") \u2014 for Medium, AWS...",
+      "version": "1.0.0",
+      "license": "MIT",
+      "category": "content",
+      "keywords": [
+        "blog",
+        "agentic-ai",
+        "aws",
+        "cncf",
+        "kubernetes",
+        "markdown"
+      ]
+    },
+    {
+      "name": "deck-architect-marp",
+      "source": "./plugins/deck-architect-marp",
+      "description": "Generates technical slide decks in Marp Markdown for CNCF, AWS Community, and Agentic AI meetups.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "category": "content",
+      "keywords": [
+        "slides",
+        "marp",
+        "cncf",
+        "aws",
+        "meetup"
+      ]
+    },
+    {
+      "name": "youtube-video-generator",
+      "source": {
+        "source": "github",
+        "repo": "Soumya14041987/youtube-video-generator"
+      },
+      "description": "Topic or URL in, complete YouTube episode out: script, diagrams, two-host voices, timeline sync, video, thumbnails and upload details.",
+      "license": "MIT",
+      "category": "video",
+      "keywords": [
+        "youtube",
+        "video",
+        "agentic"
+      ]
+    },
+    {
+      "name": "deck-architect",
+      "source": {
+        "source": "github",
+        "repo": "Soumya14041987/claude-deck-architect"
+      },
+      "description": "Polished, editable PPTX/PDF slide decks on cloud and agentic AI topics with automatic theming, architecture diagrams and curated resources.",
+      "license": "MIT",
+      "category": "content",
+      "keywords": [
+        "slides",
+        "pptx",
+        "aws",
+        "kubernetes",
+        "agentic-ai"
+      ]
+    }
+  ]
+}

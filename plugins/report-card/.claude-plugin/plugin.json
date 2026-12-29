@@ -1,0 +1,18 @@
+{
+  "name": "report-card",
+  "version": "1.0.0",
+  "description": "Generates a visual, dark-mode report card from a YouTube Studio Content-table CSV export (Advanced mode, last 28 days), split into Shorts and long-form and rolled up by playlist. Use when the user uploads a YouTube analytics CSV or asks how the channel or a playlist is doing. Covers 6 fixed...",
+  "author": {
+    "name": "Soumyadip Chatterjee",
+    "url": "https://github.com/Soumya14041987"
+  },
+  "homepage": "https://github.com/Soumya14041987/claude-skills-marketplace",
+  "repository": "https://github.com/Soumya14041987/claude-skills-marketplace",
+  "license": "MIT",
+  "keywords": [
+    "youtube",
+    "analytics",
+    "report",
+    "csv"
+  ]
+}
